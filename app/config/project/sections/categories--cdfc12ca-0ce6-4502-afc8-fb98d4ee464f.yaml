@@ -1,0 +1,24 @@
+defaultPlacement: end
+enableVersioning: true
+entryTypes:
+  -
+    uid: 77066a00-2f0a-48c0-bbd2-41faae0bd8fc # Category
+handle: categories
+maxAuthors: 1
+minAuthors: 1
+name: Categories
+previewTargets:
+  -
+    label: 'Primary entry page'
+    urlFormat: '{url}'
+propagationMethod: all
+siteSettings:
+  91c831e2-b264-4a09-a1c9-25faa8ef71c1: # Brian Hanson
+    enabledByDefault: true
+    hasUrls: true
+    template: null
+    uriFormat: 'categories/{slug}'
+structure:
+  maxLevels: null
+  uid: 77e8b9b3-db79-48e1-88ff-5de91e4aebaa
+type: structure

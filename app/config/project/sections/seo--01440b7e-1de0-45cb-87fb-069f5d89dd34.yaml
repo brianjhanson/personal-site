@@ -1,0 +1,17 @@
+defaultPlacement: end
+enableVersioning: true
+entryTypes:
+  -
+    uid: 10921d58-7e3b-4a72-acf8-d289659d87e2 # SEO
+handle: seo
+maxAuthors: 1
+minAuthors: 1
+name: SEO
+propagationMethod: all
+siteSettings:
+  91c831e2-b264-4a09-a1c9-25faa8ef71c1: # Brian Hanson
+    enabledByDefault: true
+    hasUrls: false
+    template: null
+    uriFormat: null
+type: single

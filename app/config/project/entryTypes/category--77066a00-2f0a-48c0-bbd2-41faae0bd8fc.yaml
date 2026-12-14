@@ -1,6 +1,9 @@
-defaultPlacement: end
+allowLineBreaksInTitles: false
+color: null
+description: null
 fieldLayouts:
-  c51a3a5e-22e4-478c-84ec-1dfc679f58d9:
+  250fbd0b-6e23-4db8-9083-d5f4746972ca:
+    cardThumbAlignment: end
     tabs:
       -
         elementCondition: null
@@ -36,13 +39,16 @@ fieldLayouts:
         name: Content
         uid: 587dac37-9010-46a8-baa7-97fc2e582476
         userCondition: null
-handle: categories
-name: Categories
-siteSettings:
-  91c831e2-b264-4a09-a1c9-25faa8ef71c1: # Brian Hanson
-    hasUrls: true
-    template: null
-    uriFormat: 'categories/{slug}'
-structure:
-  maxLevels: null
-  uid: d09d5fa2-a030-4ac2-b9bb-ae4af74ae965
+    thumbFieldKey: null
+handle: category
+hasTitleField: true
+icon: null
+name: Category
+showSlugField: true
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: '{title}'

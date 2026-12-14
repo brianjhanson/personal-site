@@ -1,3 +1,4 @@
+{% set seo = craft.entries.section('seo').one() %}
 {% set entries = craft.entries()
   .section('blog')
   .limit(10)

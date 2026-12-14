@@ -1,0 +1,24 @@
+defaultPlacement: end
+enableVersioning: true
+entryTypes:
+  -
+    uid: 5302ae88-2894-4b5a-b7f7-051c01bddbbc # Media Type
+handle: mediaType
+maxAuthors: 1
+minAuthors: 1
+name: 'Media Type'
+previewTargets:
+  -
+    label: 'Primary entry page'
+    urlFormat: '{url}'
+propagationMethod: all
+siteSettings:
+  91c831e2-b264-4a09-a1c9-25faa8ef71c1: # Brian Hanson
+    enabledByDefault: true
+    hasUrls: true
+    template: null
+    uriFormat: 'media-type/{slug}'
+structure:
+  maxLevels: null
+  uid: 69ae6612-81ee-449b-90b5-946610247a06
+type: structure
