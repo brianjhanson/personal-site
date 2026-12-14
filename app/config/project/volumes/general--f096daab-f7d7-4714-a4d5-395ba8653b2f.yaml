@@ -64,6 +64,7 @@ fieldLayouts:
 fs: s3Assets
 handle: general
 name: General
+propagationMethod: custom
 sortOrder: 1
 subpath: ''
 titleTranslationKeyFormat: null
