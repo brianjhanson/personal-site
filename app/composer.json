@@ -1,13 +1,11 @@
 {
   "require": {
     "craftcms/cms": "6.0.0-beta.4",
-    "craftcms/yii2-adapter": "6.0.0-beta.4",
     "league/flysystem-aws-s3-v3": "^3.0"
   },
   "config": {
     "allow-plugins": {
-      "craftcms/plugin-installer": true,
-      "yiisoft/yii2-composer": true
+      "craftcms/plugin-installer": true
     },
     "sort-packages": true,
     "optimize-autoloader": true
