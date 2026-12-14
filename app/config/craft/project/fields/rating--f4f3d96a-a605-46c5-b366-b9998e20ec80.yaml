@@ -16,4 +16,4 @@ settings:
   suffix: null
 translationKeyFormat: null
 translationMethod: none
-type: craft\fields\Number
+type: CraftCms\Cms\Field\Number

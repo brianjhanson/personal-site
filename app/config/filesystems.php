@@ -60,6 +60,16 @@ return [
             'report' => false,
         ],
 
+        's3Assets' => [
+            'driver' => 's3',
+            'key' => env('S3_ACCESS_KEY_ID'),
+            'secret' => env('S3_SECRET_ACCESS_KEY'),
+            'region' => 'us-east-1',
+            'bucket' => 'brianhanson.net-craftcms-assets',
+            'url' => env('CLOUDFRONT_URL'),
+            'visibility' => 'private',
+        ],
+
     ],
 
     /*

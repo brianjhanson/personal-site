@@ -5,11 +5,9 @@ fieldLayouts:
   c328bbd3-21bf-46fd-bfb4-0a4bab7cd678:
     cardThumbAlignment: end
     tabs:
-      -
-        elementCondition: null
+      - elementCondition: null
         elements:
-          -
-            dateAdded: null
+          - dateAdded: null
             editCondition: null
             elementCondition: null
             elementEditCondition: null
@@ -20,7 +18,7 @@ fieldLayouts:
             oldFieldUid: null
             required: false
             tip: null
-            type: craft\fieldlayoutelements\CustomField
+            type: CraftCms\Cms\FieldLayout\LayoutElements\CustomField
             uid: d8645c5f-0653-4de4-94dd-ad1858dfe753
             userCondition: null
             warning: null

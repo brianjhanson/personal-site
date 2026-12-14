@@ -1,8 +1,8 @@
 {
   "require": {
-    "craftcms/aws-s3": "^2.0.1",
-    "craftcms/cms": "^6.0.0-beta.3",
-    "craftcms/yii2-adapter": "*"
+    "craftcms/cms": "6.0.0-beta.4",
+    "craftcms/yii2-adapter": "6.0.0-beta.4",
+    "league/flysystem-aws-s3-v3": "^3.0"
   },
   "autoload": {
     "psr-4": {
@@ -26,5 +26,7 @@
       "@php artisan package:discover --ansi",
       "@php artisan craft:setup:publish --ansi"
     ]
-  }
+  },
+  "minimum-stability": "beta",
+  "prefer-stable": true
 }

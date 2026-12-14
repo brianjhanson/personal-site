@@ -7,7 +7,6 @@ settings:
   allowSelfRelations: false
   allowSubfolders: false
   allowUploads: true
-  allowedKinds: null
   branchLimit: null
   defaultPlacement: end
   defaultUploadLocationSource: 'volume:f096daab-f7d7-4714-a4d5-395ba8653b2f' # General
@@ -16,15 +15,37 @@ settings:
   maxRelations: null
   minRelations: null
   previewMode: full
-  restrictFiles: false
   restrictLocation: false
   restrictedDefaultUploadSubpath: null
   restrictedLocationSource: 'volume:f096daab-f7d7-4714-a4d5-395ba8653b2f' # General
   restrictedLocationSubpath: null
+  selectionCondition:
+    __assoc__:
+      -
+        - class
+        - CraftCms\Cms\Asset\Conditions\AssetCondition
+      -
+        - conditionRules
+        - __assoc__:
+            -
+              - operator
+              - and
+            -
+              - rules
+              -
+                - __assoc__:
+                    -
+                      - class
+                      - CraftCms\Cms\Asset\Conditions\ViewableConditionRule
+                    -
+                      - uid
+                      - f32f3b7f-e05e-41a3-bc5c-db67c07b7c62
+                    -
+                      - value
+                      - true
   selectionLabel: null
   showCardsInGrid: false
   showSiteMenu: false
-  showUnpermittedFiles: false
   showUnpermittedVolumes: false
   sources: '*'
   targetSiteId: null
@@ -32,4 +53,4 @@ settings:
   viewMode: list
 translationKeyFormat: null
 translationMethod: none
-type: craft\fields\Assets
+type: CraftCms\Cms\Field\Assets

@@ -13,4 +13,4 @@ settings:
   uiMode: normal
 translationKeyFormat: null
 translationMethod: none
-type: craft\fields\PlainText
+type: CraftCms\Cms\Field\PlainText

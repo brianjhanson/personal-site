@@ -12,4 +12,4 @@ settings:
   showTimeZone: false
 translationKeyFormat: null
 translationMethod: none
-type: craft\fields\Date
+type: CraftCms\Cms\Field\Date

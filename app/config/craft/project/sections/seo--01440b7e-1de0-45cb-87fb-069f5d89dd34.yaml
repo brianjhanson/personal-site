@@ -1,8 +1,7 @@
 defaultPlacement: end
 enableVersioning: true
 entryTypes:
-  -
-    uid: 10921d58-7e3b-4a72-acf8-d289659d87e2 # SEO
+  - uid: 10921d58-7e3b-4a72-acf8-d289659d87e2 # SEO
 handle: seo
 maxAuthors: 1
 minAuthors: 1

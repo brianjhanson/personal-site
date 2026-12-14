@@ -20,4 +20,4 @@ settings:
   viewMode: null
 translationKeyFormat: null
 translationMethod: none
-type: craft\fields\Entries
+type: CraftCms\Cms\Field\Entries

@@ -5,11 +5,9 @@ fieldLayouts:
   250fbd0b-6e23-4db8-9083-d5f4746972ca:
     cardThumbAlignment: end
     tabs:
-      -
-        elementCondition: null
+      - elementCondition: null
         elements:
-          -
-            autocapitalize: true
+          - autocapitalize: true
             autocomplete: false
             autocorrect: true
             class: null
@@ -31,7 +29,7 @@ fieldLayouts:
             step: null
             tip: null
             title: null
-            type: craft\fieldlayoutelements\TitleField
+            type: CraftCms\Cms\FieldLayout\LayoutElements\TitleField
             uid: 75455905-5cbe-46d2-a458-c25eb57ab24f
             userCondition: null
             warning: null

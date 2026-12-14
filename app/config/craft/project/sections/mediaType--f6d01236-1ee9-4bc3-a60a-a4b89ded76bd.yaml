@@ -1,15 +1,13 @@
 defaultPlacement: end
 enableVersioning: true
 entryTypes:
-  -
-    uid: 5302ae88-2894-4b5a-b7f7-051c01bddbbc # Media Type
+  - uid: 5302ae88-2894-4b5a-b7f7-051c01bddbbc # Media Type
 handle: mediaType
 maxAuthors: 1
 minAuthors: 1
 name: 'Media Type'
 previewTargets:
-  -
-    label: 'Primary entry page'
+  - label: 'Primary entry page'
     urlFormat: '{url}'
 propagationMethod: all
 siteSettings:

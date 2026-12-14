@@ -1,38 +1,69 @@
-dateModified: 1797270808
+dateModified: 1797271198
 elementSources:
-  craft\elements\Entry:
-    -
-      defaultSort:
+  CraftCms\Cms\Entry\Elements\Entry:
+    - disabled: true
+      key: 'section:c82b6dd6-a25c-4b9f-af84-60b7d080e7aa' # About
+      page: Singles
+      type: native
+    - disabled: true
+      key: 'section:01440b7e-1de0-45cb-87fb-069f5d89dd34' # SEO
+      page: Singles
+      type: native
+    - defaultSort:
         - postDate
         - desc
       disabled: false
       key: '*'
+      page: Entries
       tableAttributes:
         - section
         - postDate
         - expiryDate
         - link
       type: native
-    -
-      key: singles
-      type: native
-    -
-      heading: Channels
+    - condition:
+        class: CraftCms\Cms\Entry\Conditions\EntryCondition
+        conditionRules:
+          operator: and
+          rules:
+            - class: CraftCms\Cms\Entry\Conditions\SectionTypeConditionRule
+              operator: in
+              uid: 1aa1ba0d-86a7-4d40-9c6e-df52042f7ddc
+              values:
+                - single
+            - class: CraftCms\Cms\Entry\Conditions\ViewableConditionRule
+              uid: 5c7401d9-405a-4175-a5ab-61cb707f8078
+              value: true
+        elementType: CraftCms\Cms\Entry\Elements\Entry
+        fieldContext: global
+        forQuery: false
+      defaultSort:
+        - title
+        - asc
+      key: 'custom:0b2d6c3a-23df-4125-b7a4-a29c3c2a195d'
+      label: Singles
+      page: Entries
+      tableAttributes:
+        - status
+        - link
+      type: custom
+    - heading: Channels
+      page: Entries
       type: heading
-    -
-      disabled: false
+    - disabled: false
       key: 'section:ff5a1924-3412-4202-a2ed-204f8b93f9b0' # Blog
+      page: Entries
       tableAttributes:
         - postDate
         - 'field:855d752d-967a-4e1b-b388-3720f3eb4156' # Blog Category
         - link
       type: native
-    -
-      defaultSort:
+    - defaultSort:
         - postDate
         - desc
       disabled: false
       key: 'section:9ef18032-22ac-42a6-9efa-e43bf0852f43' # Media Diet
+      page: Entries
       tableAttributes:
         - 'field:f4f3d96a-a605-46c5-b366-b9998e20ec80' # Rating
         - 'field:465d699c-2d42-443d-8217-abd0c88a4f99' # Lede
@@ -41,26 +72,6 @@ email:
   fromEmail: brian@brianhanson.net
   fromName: brianhanson.net
   transportType: craft\mail\transportadapters\Sendmail
-fs:
-  s3Assets:
-    hasUrls: true
-    name: 'S3 Assets'
-    settings:
-      addSubfolderToRootUrl: true
-      autoFocalPoint: false
-      bucket: brianhanson.net-craftcms-assets
-      bucketSelectionMode: choose
-      cfDistributionId: $CLOUDFRONT_DISTRIBUTION_ID
-      cfPrefix: ''
-      expires: ''
-      keyId: $S3_ACCESS_KEY_ID
-      makeUploadsPublic: false
-      region: us-east-1
-      secret: $S3_SECRET_ACCESS_KEY
-      storageClass: ''
-      subfolder: ''
-    type: craft\awss3\Fs
-    url: $CLOUDFRONT_URL
 meta:
   __names__:
     2ab2d5c4-9bc9-4312-9f3e-8afbc5556542: 'Feature Image' # Feature Image
@@ -101,9 +112,8 @@ plugins:
     schemaVersion: '2.0'
 system:
   edition: solo
-  live: true
   name: brianhanson.net
-  schemaVersion: 5.12.0.2
+  schemaVersion: 6.0.0.50
   timeZone: America/Los_Angeles
 users:
   allowPublicRegistration: false

@@ -1,13 +1,12 @@
 altTranslationKeyFormat: null
 altTranslationMethod: site
+disk: s3Assets
 fieldLayouts:
   b826b93e-f1ae-4f64-abba-8bbe06816836:
     tabs:
-      -
-        elementCondition: null
+      - elementCondition: null
         elements:
-          -
-            autocapitalize: true
+          - autocapitalize: true
             autocomplete: false
             autocorrect: true
             class: null
@@ -29,13 +28,12 @@ fieldLayouts:
             step: null
             tip: null
             title: null
-            type: craft\fieldlayoutelements\assets\AssetTitleField
+            type: CraftCms\Cms\FieldLayout\LayoutElements\Assets\AssetTitleField
             uid: cb037650-a7d8-4d37-b33f-b52914089a63
             userCondition: null
             warning: null
             width: 100
-          -
-            attribute: alt
+          - attribute: alt
             class: null
             cols: null
             dateAdded: null
@@ -53,7 +51,7 @@ fieldLayouts:
             rows: null
             tip: null
             title: null
-            type: craft\fieldlayoutelements\assets\AltField
+            type: CraftCms\Cms\FieldLayout\LayoutElements\Assets\AltField
             uid: 8a083526-a7c8-4228-9d03-ce06cba99cde
             userCondition: null
             warning: null
@@ -61,8 +59,8 @@ fieldLayouts:
         name: Content
         uid: 394e3ac1-242e-447f-a681-4db757557ac1
         userCondition: null
-fs: s3Assets
 handle: general
+hasUrls: true
 name: General
 propagationMethod: custom
 sortOrder: 1

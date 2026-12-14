@@ -2,11 +2,9 @@ color: null
 fieldLayouts:
   ede66bae-eb93-42b7-a3dc-aedfaf51f430:
     tabs:
-      -
-        elementCondition: null
+      - elementCondition: null
         elements:
-          -
-            autocapitalize: true
+          - autocapitalize: true
             autocomplete: false
             autocorrect: true
             class: null
@@ -28,13 +26,12 @@ fieldLayouts:
             step: null
             tip: null
             title: null
-            type: craft\fieldlayoutelements\entries\EntryTitleField
+            type: CraftCms\Cms\FieldLayout\LayoutElements\Entries\EntryTitleField
             uid: 61ba76dc-e69b-49d8-8cd5-29d5434f00d2
             userCondition: null
             warning: null
             width: 100
-          -
-            dateAdded: null
+          - dateAdded: null
             editCondition: null
             elementCondition: null
             fieldUid: 69e37b26-a017-43d3-950b-4537e1e35394 # Markdown
@@ -43,7 +40,7 @@ fieldLayouts:
             label: null
             required: false
             tip: null
-            type: craft\fieldlayoutelements\CustomField
+            type: CraftCms\Cms\FieldLayout\LayoutElements\CustomField
             uid: b709fe6c-b277-415f-8cf2-1cf659dbfc7e
             userCondition: null
             warning: null

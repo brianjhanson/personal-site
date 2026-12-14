@@ -2,11 +2,9 @@ color: null
 fieldLayouts:
   5e6921f1-868c-48f0-8c11-35dfc39362ef:
     tabs:
-      -
-        elementCondition: null
+      - elementCondition: null
         elements:
-          -
-            autocapitalize: true
+          - autocapitalize: true
             autocomplete: false
             autocorrect: true
             class: null
@@ -28,13 +26,12 @@ fieldLayouts:
             step: null
             tip: null
             title: null
-            type: craft\fieldlayoutelements\entries\EntryTitleField
+            type: CraftCms\Cms\FieldLayout\LayoutElements\Entries\EntryTitleField
             uid: 218e8fcf-3aa3-4476-aaef-0656be085d34
             userCondition: null
             warning: null
             width: 100
-          -
-            dateAdded: null
+          - dateAdded: null
             editCondition: null
             elementCondition: null
             fieldUid: d443d31b-4223-4133-ad4a-2925a6dc9aeb # Image
@@ -43,13 +40,12 @@ fieldLayouts:
             label: null
             required: false
             tip: null
-            type: craft\fieldlayoutelements\CustomField
+            type: CraftCms\Cms\FieldLayout\LayoutElements\CustomField
             uid: 86206298-042b-483f-9424-2f6c3c951cb1
             userCondition: null
             warning: null
             width: 100
-          -
-            dateAdded: null
+          - dateAdded: null
             editCondition: null
             elementCondition: null
             fieldUid: 855d752d-967a-4e1b-b388-3720f3eb4156 # Blog Category
@@ -58,13 +54,12 @@ fieldLayouts:
             label: null
             required: false
             tip: null
-            type: craft\fieldlayoutelements\CustomField
+            type: CraftCms\Cms\FieldLayout\LayoutElements\CustomField
             uid: 42875ea0-463c-4d4c-a412-ab8592ab8853
             userCondition: null
             warning: null
             width: 100
-          -
-            dateAdded: null
+          - dateAdded: null
             editCondition: null
             elementCondition: null
             fieldUid: 465d699c-2d42-443d-8217-abd0c88a4f99 # Lede
@@ -73,13 +68,12 @@ fieldLayouts:
             label: null
             required: false
             tip: null
-            type: craft\fieldlayoutelements\CustomField
+            type: CraftCms\Cms\FieldLayout\LayoutElements\CustomField
             uid: f95f2314-ec98-4c3b-a5ac-bc0b0dda412f
             userCondition: null
             warning: null
             width: 100
-          -
-            dateAdded: null
+          - dateAdded: null
             editCondition: null
             elementCondition: null
             fieldUid: 69e37b26-a017-43d3-950b-4537e1e35394 # Markdown
@@ -88,7 +82,7 @@ fieldLayouts:
             label: null
             required: false
             tip: null
-            type: craft\fieldlayoutelements\CustomField
+            type: CraftCms\Cms\FieldLayout\LayoutElements\CustomField
             uid: 57e7174c-818a-4f93-b236-d42a0b9b3dde
             userCondition: null
             warning: null

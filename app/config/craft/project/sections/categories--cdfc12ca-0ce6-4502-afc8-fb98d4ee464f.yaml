@@ -1,15 +1,13 @@
 defaultPlacement: end
 enableVersioning: true
 entryTypes:
-  -
-    uid: 77066a00-2f0a-48c0-bbd2-41faae0bd8fc # Category
+  - uid: 77066a00-2f0a-48c0-bbd2-41faae0bd8fc # Category
 handle: categories
 maxAuthors: 1
 minAuthors: 1
 name: Categories
 previewTargets:
-  -
-    label: 'Primary entry page'
+  - label: 'Primary entry page'
     urlFormat: '{url}'
 propagationMethod: all
 siteSettings:
