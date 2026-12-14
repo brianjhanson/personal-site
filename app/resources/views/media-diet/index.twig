@@ -14,10 +14,10 @@
                     {% set imageHtml %}
                         {% if entry.image.one() %}
                             {% set image = entry.image.one() %}
-                            {% do image.setTransform({width: 200}) %}
+                            {% set transform = {width: 200} %}
                             <img
-                                src="{{ image.url }}"
-                                srcset="{{ image.getSrcset(['1x', '2x']) }}"
+                                src="{{ image.transform(transform).url }}"
+                                srcset="{{ image.getSrcset(['1x', '2x'], transform) }}"
                                 sizes="200px"
                                 width="200"
                                 loading="lazy"
