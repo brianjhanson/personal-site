@@ -1,11 +1,8 @@
 {
   "require": {
     "craftcms/aws-s3": "^2.0.1",
-    "craftcms/cms": "5.12.6",
-    "vlucas/phpdotenv": "^5.4.0"
-  },
-  "require-dev": {
-    "yiisoft/yii2-shell": "^2.0.3"
+    "craftcms/cms": "^6.0.0-beta.3",
+    "craftcms/yii2-adapter": "*"
   },
   "autoload": {
     "psr-4": {
@@ -18,14 +15,16 @@
       "yiisoft/yii2-composer": true
     },
     "sort-packages": true,
-    "optimize-autoloader": true,
-    "platform": {
-      "php": "8.2"
-    }
+    "optimize-autoloader": true
   },
   "scripts": {
     "post-root-package-install": [
       "@php -r \"file_exists('.env') || copy('.env.example', '.env');\""
+    ],
+    "post-autoload-dump": [
+      "Illuminate\\Foundation\\ComposerScripts::postAutoloadDump",
+      "@php artisan package:discover --ansi",
+      "@php artisan craft:setup:publish --ansi"
     ]
   }
 }

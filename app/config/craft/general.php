@@ -16,7 +16,6 @@ $isProd = App::env('CRAFT_ENVIRONMENT') === 'production';
 
 return GeneralConfig::create()
     ->defaultWeekStartDay(1)
-    ->omitScriptNameInUrls()
     ->devMode($isDev)
     ->allowAdminChanges($isDev)
     ->disallowRobots(!$isProd);

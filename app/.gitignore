@@ -5,3 +5,6 @@
 
 /web/cache
 
+/public/vendor/craft
+/public/storage
+/storage/*.key
