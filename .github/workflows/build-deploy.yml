@@ -12,11 +12,11 @@ jobs:
     steps:
       # Pull repository into the current pipeline
       - name: Pull repository
-        uses: actions/checkout@v2
+        uses: actions/checkout@v7
 
       # Setup container with private SSH Key (used by rsync)
       - name: Load private SSH key
-        uses: webfactory/ssh-agent@v0.4.1
+        uses: webfactory/ssh-agent@v0.10.0
         with:
           ssh-private-key: ${{ secrets.REMOTE_SSH_KEY }}
 
@@ -27,7 +27,12 @@ jobs:
 
       # Install PHP dependencies
       - name: Composer install
-        run: composer install -d app --no-interaction --no-progress --no-suggest --optimize-autoloader
+        run: composer install -d app --no-interaction --no-progress --optimize-autoloader
+
+      # Fail before any files change if the server can't run this release
+      - name: Check server PHP
+        run: |
+          ssh -o StrictHostKeyChecking=no ploi@${{ secrets.REMOTE_HOST }} 'php8.5 -r "exit(PHP_VERSION_ID >= 80500 ? 0 : 1);"'
 
       # rsync
       # exclude public/uploads is there to avoid deleting user uploaded files
@@ -46,5 +51,5 @@ jobs:
           key: ${{ secrets.REMOTE_SSH_KEY }}
           script: |
             cd ${{ secrets.REMOTE_TARGET_DIR }}
-            php artisan craft:up --no-interaction
-            php artisan craft:clear-caches:all
+            php8.5 artisan craft:up --no-interaction
+            php8.5 artisan craft:clear-caches:all
