@@ -20,16 +20,22 @@ jobs:
         with:
           ssh-private-key: ${{ secrets.REMOTE_SSH_KEY }}
 
+      - name: Set up PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.5'
+
       # Install PHP dependencies
       - name: Composer install
         run: composer install -d app --no-interaction --no-progress --no-suggest --optimize-autoloader
 
       # rsync
-      # exclude web/uploads is there to avoid deleting user uploaded files
+      # exclude public/uploads is there to avoid deleting user uploaded files
+      # storage runtime folders hold logs, sessions and caches that must survive a deploy
       # Setting StrictHostKeyChecking=no will automatically add new host keys to the user known hosts files.
       - name: Deploy with rsync
         run: |
-          rsync -azh --delete-after --exclude={"/web/uploads/","/node_modules/","/.git/","/.github/","/.env"} -e "ssh -o StrictHostKeyChecking=no" ./app/ ploi@${{ secrets.REMOTE_HOST }}:${{ secrets.REMOTE_TARGET_DIR }}
+          rsync -azh --delete-after --exclude={"/public/uploads/","/node_modules/","/.git/","/.github/","/.env","/storage/logs/*","/storage/backups/*","/storage/runtime/*","/storage/app/*","/storage/framework/cache/*","/storage/framework/sessions/*","/storage/framework/views/*"} -e "ssh -o StrictHostKeyChecking=no" ./app/ ploi@${{ secrets.REMOTE_HOST }}:${{ secrets.REMOTE_TARGET_DIR }}
 
       # execute Craft commands on remote server
       - name: Execute SSH commmands on remote server
@@ -40,6 +46,5 @@ jobs:
           key: ${{ secrets.REMOTE_SSH_KEY }}
           script: |
             cd ${{ secrets.REMOTE_TARGET_DIR }}
-            chmod a+x craft
-            php craft up
-            php craft clear-caches/all
+            php artisan craft:up --no-interaction
+            php artisan craft:clear-caches:all

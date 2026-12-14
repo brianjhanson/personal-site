@@ -3,7 +3,6 @@
 /vendor
 .DS_Store
 
-/web/cache
 
 /public/vendor/craft
 /public/storage

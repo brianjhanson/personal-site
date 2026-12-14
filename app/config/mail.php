@@ -67,7 +67,8 @@ return [
 
         'sendmail' => [
             'transport' => 'sendmail',
-            'path' => env('MAIL_SENDMAIL_PATH', '/usr/sbin/sendmail -bs -i'),
+            // Prefer the server's configured sendmail command
+            'path' => env('MAIL_SENDMAIL_PATH', ini_get('sendmail_path') ?: '/usr/sbin/sendmail -bs -i'),
         ],
 
         'log' => [
